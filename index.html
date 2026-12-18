@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>MSW AI Lab: 13 apps and live demos</title><meta name="claude:search" content="MSW AI Lab presentation: a slide for each of 13 apps, each followed by a guided live demo with sample data."><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>section{padding:112px 128px 150px;background:#F6F8FB;color:#12284C;font-family:'Inter',Arial,sans-serif}
+h1,h2{font-family:'Space Grotesk',Arial,sans-serif;margin:0;font-weight:600;letter-spacing:-1px}
+h2{font-size:68px;line-height:1.1}
+p{margin:0}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.eyebrow{font-size:26px;font-weight:600;color:#0069A8;margin-bottom:12px}
+.status{font-size:28px;font-weight:600;color:#12284C;background:#D5E8F5;padding:14px 28px;border-radius:8px;white-space:nowrap}
+.body{display:flex;gap:72px;margin-top:48px}
+.qa{width:1010px;display:flex;flex-direction:column;gap:34px}
+.q{border-top:2px solid #B9C7D8;padding-top:20px}
+.q h3{font-size:28px;font-weight:600;color:#0069A8;margin:0 0 10px}
+.q .a{font-size:30px;line-height:1.4;color:#12284C}
+.side{width:582px;display:flex;flex-direction:column;gap:28px}
+.fact{background:#12284C;padding:40px;border-radius:12px}
+.fact .num{font-family:'Space Grotesk',Arial,sans-serif;font-size:84px;line-height:1.1;font-weight:600;color:#FFFDF7}
+.fact .cap{font-size:28px;line-height:1.4;color:#CFE0F0;margin-top:16px}
+.watch{background:#FBE9D2;padding:32px 40px;border-radius:12px}
+.watch h3{font-size:28px;margin:0 0 10px;color:#7A3E00;font-weight:600}
+.watch .w{font-size:26px;line-height:1.4;color:#4A2A08}
+.foot{position:absolute;left:128px;bottom:60px;width:1664px;font-size:24px;color:#51637D}
+.dark{background:#12284C;color:#FFFDF7;display:flex;flex-direction:column;justify-content:center}
+.dark h1{font-size:120px;line-height:1.05;width:1400px}
+.dark .sub{font-size:40px;line-height:1.4;color:#CFE0F0;margin-top:40px;width:1300px}
+table{width:1664px;border-collapse:collapse;margin-top:36px;font-size:26px}
+th{text-align:left;color:#0069A8;font-weight:600;padding:10px 16px;border-bottom:2px solid #12284C}
+td{padding:9px 16px;border-bottom:1px solid #C9D4E1;color:#12284C}
+.acts{display:flex;flex-direction:column;gap:30px;margin-top:56px}
+.act{border-top:2px solid #B9C7D8;padding-top:24px;display:flex;gap:48px}
+.act .who{width:420px;font-size:34px;font-weight:600;color:#12284C}
+.act .do{width:1190px;font-size:30px;line-height:1.4;color:#12284C}
+.phi{font-size:28px;font-weight:600;padding:14px 28px;border-radius:8px;white-space:nowrap}
+.phi-y{background:#FBD9B5;color:#5C2E00}
+.phi-l{background:#FFF0C7;color:#4F3B00}
+.phi-n{background:#D5E8F5;color:#12284C}
+.fact .lab{font-size:28px;font-weight:600;color:#9BD0F2;margin-bottom:20px}
+.fact .why{font-size:28px;line-height:1.4;color:#FFFDF7;margin-top:28px;padding-top:28px;border-top:2px solid #48618A}
+.lead{font-size:28px;line-height:1.4;color:#3B4F6E;margin-top:20px}
+.cols{display:flex;gap:40px;margin-top:44px}
+.col{width:528px;padding:36px;border-radius:12px}
+.col h3{font-size:34px;margin:0 0 10px;font-weight:600}
+.col .d{font-size:26px;line-height:1.35;margin-bottom:24px}
+.col .i{font-size:26px;line-height:1.35;margin-top:14px}
+.mkt{background:#E3ECF5;padding:28px 36px;border-radius:12px}
+.mkt h3{font-size:28px;margin:0 0 10px;color:#0069A8;font-weight:600}
+.mkt .m{font-size:26px;line-height:1.4;color:#12284C}
+.fact h3{font-size:28px;margin:0 0 10px;color:#9BD0F2;font-weight:600}
+.fact .h2nd{margin-top:28px}
+.fact .f{font-size:26px;line-height:1.4;color:#FFFDF7}
+.fact{padding:32px 36px}
+.side{gap:24px}
+
+.demo{position:absolute;right:128px;bottom:46px;margin:0;font-size:26px}
+.demo a{display:block;background:#0069A8;color:#FFFFFF;text-decoration:none;font-weight:600;padding:12px 26px;border-radius:8px}
+
+.lks{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}.lk{display:flex;flex-direction:column;gap:8px;background:#E3ECF5;border-radius:12px;padding:28px 32px;text-decoration:none;color:#12284C}.lk b{font-family:"Space Grotesk",Arial,sans-serif;font-size:34px;font-weight:600}.lk span{font-size:22px;color:#0069A8}.lk:hover{background:#D3E2F0}
+[data-key=live] .lks,#live .lks{margin-top:28px;gap:12px}[data-key=live] .lk,#live .lk{padding:12px 30px;gap:2px}[data-key=live] .lk b,#live .lk b{font-size:28px}
+
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#F6F8FB}
+#bar{position:fixed;inset:0 0 auto 0;height:44px;z-index:5;background:#0C1D3A;color:#fff;display:flex;align-items:center;gap:6px;padding:0 10px;font:600 15px Inter,Arial,sans-serif}
+#bar a{color:#fff;text-decoration:none;border:1px solid #5a7398;border-radius:6px;padding:6px 12px;white-space:nowrap}#bar a:hover{background:#223a63}#bar a[hidden]{display:none}#bar button{font:inherit;color:#fff;background:none;border:0;border-radius:6px;padding:7px 12px;cursor:pointer;white-space:nowrap}#bar button:hover{background:#223a63}#bar button:disabled{opacity:.4;cursor:default}
+#where{flex:1;min-width:0;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+button:focus-visible{outline:3px solid #E0A030;outline-offset:2px}
+#view{position:fixed;inset:44px 0 0 0;overflow:hidden}
+#stage{position:absolute;width:1920px;height:1080px;left:0;top:0;transform-origin:0 0}#stage>section{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;visibility:hidden}#stage>section.on{visibility:visible}
+.go{position:absolute;right:128px;bottom:40px;display:flex;gap:16px;align-items:center}.full{font:600 26px Inter,Arial,sans-serif;color:#0069A8;text-decoration:none;border:2px solid #0069A8;border-radius:10px;padding:14px 26px}.full:hover{background:#E6F0F8}.seedemo{font:600 26px Inter,Arial,sans-serif;background:#0069A8;color:#fff;border:0;border-radius:10px;padding:16px 30px;cursor:pointer}.seedemo:hover{background:#00568A}
+iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff;visibility:hidden}iframe.on{visibility:visible}
+#menu{position:fixed;inset:44px 0 0 0;z-index:4;background:#0C1D3A;color:#fff;overflow:auto;padding:32px max(24px,calc(50vw - 560px)) 48px;font-family:Inter,Arial,sans-serif}#menu[hidden]{display:none}
+#menu h2{font-size:32px;letter-spacing:-.5px}#menu .hint{color:#CFE0F0;font-size:16px;margin:8px 0 20px}#menu .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,500px),1fr));column-gap:48px}
+#menu .r{display:flex;align-items:center;gap:8px;border-top:1px solid #33496f;padding:10px 0;font-size:19px;font-weight:600}#menu .r span{flex:1}#menu .r button{font:600 16px Inter,Arial,sans-serif;color:#fff;background:#223a63;border:0;border-radius:8px;padding:10px 16px;cursor:pointer}#menu .r button:hover{background:#0069A8}#menu .r button[aria-current]{background:#0069A8}
+@media(max-width:640px){#bar button{padding:7px 8px;font-size:13px}#where{font-size:13px}}
+</style></head><body>
+<div id="bar"><button id="m" aria-expanded="false" aria-controls="menu">All apps</button><div id="where" aria-live="polite"></div><a id="u" target="_blank" rel="noopener" hidden>Open the full app ↗</a><button id="p">Previous</button><button id="n">Next</button><button id="f">Full screen</button></div>
+<main id="view"><div id="stage"><section id="s-cover" data-key="cover" class="dark">
+<h1>MSW AI Lab projects</h1>
+<p class="sub">What 13 projects do, how they help and the value they show</p>
+<p class="sub">December 8, 2026</p>
+
+</section>
+
+<section id="s-overview" data-key="overview">
+<h2>The portfolio at a glance</h2>
+<table>
+<tr><th style="width:340px">Project</th><th style="width:300px">Area</th><th style="width:664px">Who it serves</th><th style="width:360px">Patient data</th></tr>
+<tr><td><b>CardiacIQ</b></td><td>Patient care</td><td>Cardiac CT program staff</td><td>Could contain PHI</td></tr>
+<tr><td><b>PTO App</b></td><td>Operations</td><td>Practice staff and their managers</td><td>No PHI</td></tr>
+<tr><td><b>MSWHeart</b></td><td>Operations</td><td>The entire practice</td><td>No PHI</td></tr>
+<tr><td><b>LipidIQ</b></td><td>Patient care</td><td>Cardiology and lipid clinic staff</td><td>Could contain PHI</td></tr>
+<tr><td><b>ECG Trainer</b></td><td>Education</td><td>Anyone who needs to read ECGs or telemetry</td><td>No PHI</td></tr>
+<tr><td><b>HTN App</b></td><td>Patient care</td><td>Firefighters, police officers and their care team</td><td>Could contain PHI</td></tr>
+<tr><td><b>Consult App</b></td><td>Operations</td><td>Cardiology and stroke consult teams</td><td>Patient-level, no names</td></tr>
+<tr><td><b>The Hub</b></td><td>Data analytics</td><td>Leadership, practice managers and quality teams</td><td>No PHI</td></tr>
+<tr><td><b>FellowshipIQ</b></td><td>Education</td><td>Faculty, fellows and program directors</td><td>No PHI</td></tr>
+<tr><td><b>Gboard</b></td><td>Building platform</td><td>Anyone in the lab with an idea</td><td>No PHI</td></tr>
+<tr><td><b>Research Screening</b></td><td>Research</td><td>Research coordinators and clinicians</td><td>Could contain PHI</td></tr>
+<tr><td><b>GrantOS</b></td><td>Research</td><td>Researchers and program managers</td><td>No PHI</td></tr>
+<tr><td><b>Axion</b></td><td>Research</td><td>Study coordinators and PIs</td><td>Could contain PHI</td></tr>
+</table>
+<p class="lead">Each app slide starts with the gap our team saw, then what we built for it.</p>
+
+</section>
+
+<section id="s-phi" data-key="phi">
+<h2>Which apps could contain PHI</h2>
+<div class="cols">
+<div class="col phi-y"><h3>Could contain PHI</h3><p class="d">Can store identifiable patient information</p>
+<p class="i"><b>CardiacIQ:</b> names, birth dates, insurance</p>
+<p class="i"><b>HTN App:</b> readings, messages, call notes</p>
+<p class="i"><b>LipidIQ:</b> labs, insurance, enrollment forms</p>
+<p class="i"><b>Research Screening:</b> clinic lists and chart history</p>
+<p class="i"><b>Axion:</b> trial participants, consent and visits (test data only today)</p>
+</div>
+<div class="col phi-l"><h3>Patient-level, no names</h3><p class="d">Confirm with compliance how to handle it</p>
+<p class="i"><b>Consult App:</b> individual orders with times, units and reasons, but no names or record numbers</p>
+</div>
+<div class="col phi-n"><h3>No PHI</h3><p class="d">Not designed to store patient information</p>
+<p class="i"><b>MSWHeart:</b> stores visit counts only</p>
+<p class="i"><b>PTO App:</b> employee leave records</p>
+<p class="i"><b>GrantOS:</b> lab and funding facts</p>
+<p class="i"><b>The Hub:</b> counts and trends across Epic reports</p>
+<p class="i"><b>ECG Trainer:</b> public, de-identified tracings</p>
+<p class="i"><b>FellowshipIQ:</b> no patient details by design</p>
+<p class="i"><b>Gboard:</b> app-building work</p>
+</div>
+</div>
+
+</section>
+
+<section id="s-cardiaciq" data-key="cardiaciq">
+<div class="top"><div><p class="eyebrow">Patient care</p><h2>CardiacIQ</h2></div><p class="phi phi-y">Could contain PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">Patients who qualify for advanced CT analysis can be missed, because insurance approval, scan attendance, results and orders are tracked in different places.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">A single daily worklist that follows each cardiac CT patient from authorization through the scan to the HeartFlow FFR or plaque analysis order, applying our clinical and payer rules.</p></div>
+<div class="q"><h3>The value</h3><p class="a">Increases profit margin and throughput for the system, and ensures each eligible patient receives the right analysis once, at the right time.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">HeartFlow analyzes the scan and returns results. Epic holds the schedule and the chart.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">Neither tracks a patient across every step. CardiacIQ connects them and flags the order before the opportunity is lost.</p></div></div>
+</div>
+<p class="foot">For: Cardiac CT program staff</p>
+
+<div class="go"><a class="full" href="https://cardiaciq.mswlab.ai" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-pto" data-key="pto">
+<div class="top"><div><p class="eyebrow">Operations</p><h2>PTO App</h2></div><p class="phi phi-n">No PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">Not every manager knew who was calling out. Call-outs arrived by text, email or phone, so the people affected were not always told, and there was no record to recognize patterns.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">A custom PTO app for time-off requests and same-day call-outs, with our union rules built in. Automated text messages reach everyone who needs to know.</p></div>
+<div class="q"><h3>The value</h3><p class="a">Shared awareness across every type of staff, and a record of absences over time. Approved absences sync into MSWHeart, where managers rebalance coverage.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">Staff record leave in Sinai’s timekeeping and HR systems, which manage balances and payroll. The app is a check alongside TimeKeep, not a replacement.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">Those systems record the absence. Ours makes sure the right people learn about it the same day, including whoever manages the affected schedule.</p></div></div>
+</div>
+<p class="foot">For: Practice staff and their managers</p>
+
+<div class="go"><a class="full" href="https://pto.mswlab.ai" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-mswheart" data-key="mswheart">
+<div class="top"><div><p class="eyebrow">Operations</p><h2>MSWHeart</h2></div><p class="phi phi-n">No PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">The office day was planned in separate places: provider schedules, MA assignments, testing capacity and time off. Coverage gaps surfaced only on the day.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">One view of the practice’s daily operations: who is working, where, and how many patients and tests the day can absorb, with suggestions to fill each gap.</p></div>
+<div class="q"><h3>The value</h3><p class="a">Fewer coverage gaps, fairer workloads and a clear view of daily, weekly and monthly targets. Absences from the PTO App appear here automatically.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">Amion holds our on-call schedules. QGenda sells provider scheduling and room management.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">Neither reflects how this practice runs. MSWHeart compares our staffing with Epic schedules and actual volume, including MA and testing lab workflows.</p></div></div>
+</div>
+<p class="foot">For: The entire practice</p>
+
+<div class="go"><a class="full" href="https://scheduler.mswheart.com" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-lipidiq" data-key="lipidiq">
+<div class="top"><div><p class="eyebrow">Patient care</p><h2>LipidIQ</h2></div><p class="phi phi-y">Could contain PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">Many clinic patients were not at their LDL goal, and requests for advanced lipid therapies were often denied for missing step-therapy requirements.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">Monitors our clinic patients against LDL guidelines and identifies those who are not at goal. It then supports the requirements for advanced lipid therapies, from coverage criteria to enrollment.</p></div>
+<div class="q"><h3>The value</h3><p class="a">More patients reach guideline-directed LDL goals, with fewer denials. The same model can be applied to other therapies and specialties.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">CoverMyMeds handles benefits and prior authorization. Manufacturer portals, such as the Leqvio Service Center, support their own product.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">Those tools begin after a drug has been chosen. LipidIQ begins earlier, by screening the patient population.</p></div></div>
+</div>
+<p class="foot">For: Cardiology and lipid clinic staff</p>
+
+<div class="go"><a class="full" href="https://www.lipidiq.app" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-ecg" data-key="ecg">
+<div class="top"><div><p class="eyebrow">Education</p><h2>ECG Trainer</h2></div><p class="phi phi-n">No PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">Dr. Tansu Eris, a resident, found that her own training offered too little structured practice reading ECGs, and almost none watching live telemetry.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">ECG Trainer was created to close that gap: practice on real, de-identified ECGs and telemetry strips, ACLS drills and a telemetry station simulator, with instant feedback.</p></div>
+<div class="q"><h3>The value</h3><p class="a">Learners build skill and confidence at their own pace, without waiting for the right case to appear on a shift.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">Apps such as ECG Academy offer ECG cases and quizzes. ECG and ACLS Tutor covers rhythms and code practice.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">Built with Dr. Eris and our own EP providers, it brings ECGs, telemetry, ACLS and a monitor simulator together in one tool.</p></div></div>
+</div>
+<p class="foot">For: Anyone who needs to read ECGs or telemetry</p>
+
+<div class="go"><a class="full" href="https://ecgtrainer.mswlab.ai" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-htn" data-key="htn">
+<div class="top"><div><p class="eyebrow">Patient care</p><h2>HTN App</h2></div><p class="phi phi-y">Could contain PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">First responders face high rates of hypertension, yet general monitoring programs enroll through a personal physician and are not built around their unions or schedules.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">A remote monitoring program for firefighters and police officers: union sign-up, Omron and A&amp;D cuffs, AI triage of readings, call briefs and in-app messaging.</p></div>
+<div class="q"><h3>The value</h3><p class="a">The care team reaches the members who need attention sooner, with readings, outreach and follow-up kept together.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">Sinai’s Condition Management Program and Omron VitalSight offer home monitoring. HealthSnap is another vendor.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">One program designed for this population, which we can adapt as the program grows.</p></div></div>
+</div>
+<p class="foot">For: Firefighters, police officers and their care team</p>
+
+<div class="go"><a class="full" href="https://dashboard.htnprevention.org" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-consult" data-key="consult">
+<div class="top"><div><p class="eyebrow">Operations</p><h2>Consult App</h2></div><p class="phi phi-l">Patient-level, no names</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">Consult information exists in Epic and the data warehouse, but teams had no shared operational view of what is waiting, how long responses take, or where requests go wrong.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">An operational view and work queue for cardiology and stroke consults across Mount Sinai hospitals, with the longest waits first and feedback on individual requests.</p></div>
+<div class="q"><h3>The value</h3><p class="a">Delays become visible, so leaders can match coverage to demand and confirm whether changes work.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">Epic holds the orders and the data warehouse stores them. Amion lists who is on call.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">Those systems store the data. This turns it into a daily queue. Work is still documented in Epic, so the queue must earn that extra step.</p></div></div>
+</div>
+<p class="foot">For: Cardiology and stroke consult teams</p>
+
+<div class="go"><a class="full" href="https://stage-consult-board-three.vercel.app/board?dp=cardiology" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-hub" data-key="hub">
+<div class="top"><div><p class="eyebrow">Data analytics</p><h2>The Hub</h2></div><p class="phi phi-n">No PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">Each Epic report answers one question at a time. Following a patient from referral to visit to billing meant several reports and manual matching.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">A layer that joins our referral, visit, order and charge reports, so the same patients can be followed across them and questions can be asked in plain language.</p></div>
+<div class="q"><h3>The value</h3><p class="a">Surfaces actionable gaps, such as referred patients who never booked, and shows how our practices and providers are performing.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">Sinai has Epic SlicerDicer for self-service reports. We still use it, and its exports feed The Hub.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">SlicerDicer reports on one data set at a time. The Hub connects them with our own cardiology definitions.</p></div></div>
+</div>
+<p class="foot">For: Leadership, practice managers and quality teams</p>
+
+<div class="go"><a class="full" href="https://the-hub-gold.vercel.app" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-fellowshipiq" data-key="fellowshipiq">
+<div class="top"><div><p class="eyebrow">Education</p><h2>FellowshipIQ</h2></div><p class="phi phi-n">No PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">ACGME requires Milestone ratings twice a year, but long evaluation forms take faculty time and often produce vague comments.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">Faculty describe a fellow’s performance in a short voice or text conversation. FellowshipIQ drafts an evaluation tied to ACGME Milestones for the physician to review and sign.</p></div>
+<div class="q"><h3>The value</h3><p class="a">Saves physician time and gives fellows specific feedback, backed by examples the competency committee can use.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">Sinai uses New Innovations, where evaluations are completed. Other institutions use MedHub.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">It works above New Innovations: an easier conversation first, then evidence-based feedback entered there.</p></div></div>
+</div>
+<p class="foot">For: Faculty, fellows and program directors</p>
+
+<div class="go"><a class="full" href="https://fellowshipiq.com" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-gboard" data-key="gboard">
+<div class="top"><div><p class="eyebrow">Building platform</p><h2>Gboard</h2></div><p class="phi phi-n">No PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">With agentic AI, more providers and non-coders are building solutions in the health system. Physicians have ideas and staff have bottlenecks, but there was no secure way for them to build.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">Gboard is our secure way to do it: a guided hub that turns an idea into a working app, with AI agents that plan, build and test it.</p></div>
+<div class="q"><h3>The value</h3><p class="a">Places app creation with the people closest to the problem, while security checks, testing and release approval are built in.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">Lovable and Replit build apps from plain language. Microsoft Power Apps offers low-code tools for organizations.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">General builders do not know our rules, and some will not sign HIPAA agreements. Gboard builds in our lab’s accounts, from our security template, with human approval.</p></div></div>
+</div>
+<p class="foot">For: Anyone in the lab with an idea</p>
+
+<div class="go"><a class="full" href="https://gboard.mswlab.ai" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-research" data-key="research">
+<div class="top"><div><p class="eyebrow">Research</p><h2>Research Screening</h2></div><p class="phi phi-y">Could contain PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">Epic and data warehouse queries screen patients for one trial at a time, so a patient eligible for several studies may never be considered for most of them.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">Screens each clinic patient against all of our open trials at the same time, using the same data, and gives coordinators a daily work queue.</p></div>
+<div class="q"><h3>The value</h3><p class="a">Patients are identified while they are in clinic. Criteria are fully customizable, with hard exclusions and soft exclusions for missing data.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">Epic and the data warehouse support patient queries, built one trial at a time.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">One patient, every trial, in a single screen, with the reasons each trial fits or does not.</p></div></div>
+</div>
+<p class="foot">For: Research coordinators and clinicians</p>
+
+<div class="go"><a class="full" href="https://researchscreener.mswlab.ai" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-grantos" data-key="grantos">
+<div class="top"><div><p class="eyebrow">Research</p><h2>GrantOS</h2></div><p class="phi phi-n">No PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">Funding databases list thousands of opportunities, but someone still has to read each one, judge the fit and write the application.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">Searches grants, foundation and industry awards and computing credits, rejects poor fits with a reason, and drafts applications to each funder’s criteria for review.</p></div>
+<div class="q"><h3>The value</h3><p class="a">Takes on the search and first drafts, so the team can spend its time running studies and programs.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">Sinai offers the SPIN funding database, a research email list and monthly funding packets. Others use Pivot-RP.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">It knows our projects, checks claims against our facts and never submits on its own.</p></div></div>
+</div>
+<p class="foot">For: Researchers and program managers</p>
+
+<div class="go"><a class="full" href="https://grantos-cyan.vercel.app" target="_blank" rel="noopener">Open the full app ↗</a><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-axion" data-key="axion">
+<div class="top"><div><p class="eyebrow">Research</p><h2>Axion</h2></div><p class="phi phi-y">Could contain PHI</p></div>
+<div class="body">
+<div class="qa">
+<div class="q"><h3>The gap</h3><p class="a">Coordinators track visit windows, missing data, IRB and delegation deadlines and site finances across protocols, spreadsheets and email, and errors surface late.</p></div>
+<div class="q"><h3>What we built</h3><p class="a">A clinical-trial operations platform for Mount Sinai research staff, from start-up to close-out: visit schedules built from the protocol, participants, consent, team and training, and site finance.</p></div>
+<div class="q"><h3>The value</h3><p class="a">Every open item shows the evidence behind it, schedules follow the protocol’s own rules, and an assistant answers from recorded facts only. People approve every change.</p></div>
+</div>
+<div class="side"><div class="mkt"><h3>What already exists</h3><p class="m">Sinai uses OnCore (Advarra) as its trial management system for study status, enrollment and accrual. Protocol calendars and finance tracking there are optional.</p></div><div class="fact"><h3>How ours differs</h3><p class="f">It is built around the coordinator’s daily work: what is due, what is missing and why. It works alongside OnCore, not in place of it.</p></div></div>
+</div>
+<p class="foot">For: Study coordinators and PIs</p>
+
+<div class="go"><button class="seedemo" type="button">See the demo</button></div></section>
+
+<section id="s-live" data-key="live"><div class="top"><div><p class="eyebrow">MSW AI Lab</p><h2>Open the live apps</h2></div></div><div class="lks"><a class="lk" href="https://cardiaciq.mswlab.ai" target="_blank" rel="noopener"><b>CardiacIQ</b><span>cardiaciq.mswlab.ai ↗</span></a><a class="lk" href="https://pto.mswlab.ai" target="_blank" rel="noopener"><b>PTO App</b><span>pto.mswlab.ai ↗</span></a><a class="lk" href="https://scheduler.mswheart.com" target="_blank" rel="noopener"><b>MSWHeart</b><span>scheduler.mswheart.com ↗</span></a><a class="lk" href="https://www.lipidiq.app" target="_blank" rel="noopener"><b>LipidIQ</b><span>lipidiq.app ↗</span></a><a class="lk" href="https://ecgtrainer.mswlab.ai" target="_blank" rel="noopener"><b>ECG Trainer</b><span>ecgtrainer.mswlab.ai ↗</span></a><a class="lk" href="https://dashboard.htnprevention.org" target="_blank" rel="noopener"><b>HTN App</b><span>dashboard.htnprevention.org ↗</span></a><a class="lk" href="https://stage-consult-board-three.vercel.app/board?dp=cardiology" target="_blank" rel="noopener"><b>Consult App</b><span>stage-consult-board-three.vercel.app ↗</span></a><a class="lk" href="https://the-hub-gold.vercel.app" target="_blank" rel="noopener"><b>The Hub</b><span>the-hub-gold.vercel.app ↗</span></a><a class="lk" href="https://fellowshipiq.com" target="_blank" rel="noopener"><b>FellowshipIQ</b><span>fellowshipiq.com ↗</span></a><a class="lk" href="https://gboard.mswlab.ai" target="_blank" rel="noopener"><b>Gboard</b><span>gboard.mswlab.ai ↗</span></a><a class="lk" href="https://researchscreener.mswlab.ai" target="_blank" rel="noopener"><b>Research Screening</b><span>researchscreener.mswlab.ai ↗</span></a><a class="lk" href="https://grantos-cyan.vercel.app" target="_blank" rel="noopener"><b>GrantOS</b><span>grantos-cyan.vercel.app ↗</span></a><span class="lk"><b>Axion</b><span>In build, not yet live</span></span></div><p class="foot">Live apps may ask you to sign in, and some hold patient information.</p></section>
+
+</div></main>
+<div id="menu" hidden><h2>All apps</h2><p class="hint">The arrow keys move from slide to slide. Click "See the demo" on any app slide to open its demo; inside a demo the arrow keys move through its steps. All demo data is made up.</p><div class="g"></div></div>
+<script>
+const I=[{"k": "cover", "n": "Title", "d": false, "u": ""}, {"k": "overview", "n": "All 13 apps", "d": false, "u": ""}, {"k": "phi", "n": "Patient data", "d": false, "u": ""}, {"k": "cardiaciq", "n": "CardiacIQ", "d": true, "u": "https://cardiaciq.mswlab.ai"}, {"k": "pto", "n": "PTO App", "d": true, "u": "https://pto.mswlab.ai"}, {"k": "mswheart", "n": "MSWHeart", "d": true, "u": "https://scheduler.mswheart.com"}, {"k": "lipidiq", "n": "LipidIQ", "d": true, "u": "https://www.lipidiq.app"}, {"k": "ecg", "n": "ECG Trainer", "d": true, "u": "https://ecgtrainer.mswlab.ai"}, {"k": "htn", "n": "HTN App", "d": true, "u": "https://dashboard.htnprevention.org"}, {"k": "consult", "n": "Consult App", "d": true, "u": "https://stage-consult-board-three.vercel.app/board?dp=cardiology"}, {"k": "hub", "n": "The Hub", "d": true, "u": "https://the-hub-gold.vercel.app"}, {"k": "fellowshipiq", "n": "FellowshipIQ", "d": true, "u": "https://fellowshipiq.com"}, {"k": "gboard", "n": "Gboard", "d": true, "u": "https://gboard.mswlab.ai"}, {"k": "research", "n": "Research Screening", "d": true, "u": "https://researchscreener.mswlab.ai"}, {"k": "grantos", "n": "GrantOS", "d": true, "u": "https://grantos-cyan.vercel.app"}, {"k": "axion", "n": "Axion", "d": true, "u": ""}, {"k": "live", "n": "Live apps", "d": false, "u": ""}];const $=s=>document.querySelector(s);const L=[];for(const x of I){L.push({h:x.k,k:x.k,n:x.n,d:0});if(x.d)L.push({h:x.k+"-demo",k:x.k,n:x.n,d:1})}
+const F={};let c=-1;const view=$("#view"),stage=$("#stage"),menu=$("#menu");
+function frame(k){if(!F[k]){const f=document.createElement("iframe");f.title=I.find(x=>x.k===k).n+" demo";f.src="demos/"+k+".html"+(k===L[L.length-1].k?"#last":"");view.append(f);F[k]={f,used:false}}return F[k]}
+function drop(k){F[k].f.remove();delete F[k]}
+function step(d){let n=c+d;while(L[n]?.d)n+=d;if(L[c].d&&d<0)n=L.findIndex(x=>x.h===L[c].k);return go(n,d>0)}
+function go(n,fwd,push=true){if(n<0)return;if(n>=L.length)return openMenu(true);const a=L[n];if(a.d&&fwd&&F[a.k]?.used)drop(a.k);c=n;
+ const near=new Set(L.slice(Math.max(0,n-1),n+2).filter(x=>x.d).map(x=>x.k));for(const k in F)if(!near.has(k))drop(k);near.forEach(frame);
+ document.querySelectorAll("#stage>section").forEach(s=>s.classList.toggle("on",!a.d&&s.dataset.key===a.k));for(const k in F)F[k].f.classList.toggle("on",!!a.d&&k===a.k);
+ view.style.background=a.k==="cover"?"#12284C":"";stage.style.visibility=a.d?"hidden":"";const it=I.find(x=>x.k===a.k);$("#u").hidden=!(a.d&&it.u);if(it.u)$("#u").href=it.u;$("#where").textContent=a.n+(a.d?" demo":"");$("#p").disabled=!n;$("#n").textContent=a.d?"Next slide":"Next";$("#p").textContent=a.d?"Back to slide":"Previous";
+ openMenu(false);if(a.d){F[a.k].used=true;focusDemo()}else{document.activeElement?.blur?.();window.focus()}try{if(location.hash!=="#"+a.h)(push?history.pushState:history.replaceState).call(history,null,"","#"+a.h)}catch{}
+ document.querySelectorAll("#menu [data-h]").forEach(b=>b.dataset.h===a.h?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current"))}
+function focusDemo(){const a=L[c];if(a?.d){F[a.k].f.focus();try{F[a.k].f.contentWindow.focus()}catch{}}}
+function openMenu(o){menu.hidden=!o;$("#m").setAttribute("aria-expanded",o);$("#m").textContent=o?"Close":"All apps"}
+function fit(){const w=view.clientWidth,h=view.clientHeight,k=Math.min(w/1920,h/1080);stage.style.transform=`translate(${(w-1920*k)/2}px,${(h-1080*k)/2}px) scale(${k})`;}
+addEventListener("resize",fit);fit();
+addEventListener("message",e=>{const a=L[c];if(!a?.d||e.source!==F[a.k]?.f.contentWindow)return;const m=e.data?.demo;if(m==="next")step(1);if(m==="prev")step(-1);if(m==="ready"&&menu.hidden)focusDemo()});
+addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.key==="Escape"&&!menu.hidden){openMenu(false);focusDemo();return}const N=["ArrowRight","PageDown"].includes(e.key)||(e.key===" "&&e.target.tagName!=="BUTTON"),P=["ArrowLeft","PageUp"].includes(e.key);if(!N&&!P||!menu.hidden)return;e.preventDefault();const a=L[c];if(a.d){F[a.k].f.contentWindow.postMessage({demoCmd:N?"next":"prev"},"*");focusDemo()}else step(N?1:-1)});
+$("#n").onclick=()=>step(1);$("#p").onclick=()=>step(-1);$("#m").onclick=()=>{openMenu(menu.hidden);if(menu.hidden)focusDemo()};
+const fs=$("#f");fs.hidden=true;fs.onclick=()=>{(document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()).catch(()=>{fs.hidden=true});setTimeout(focusDemo,300)};addEventListener("fullscreenchange",()=>{fs.textContent=document.fullscreenElement?"Exit full screen":"Full screen"});
+document.querySelectorAll(".seedemo").forEach(b=>b.onclick=()=>go(c+1,true));
+for(const x of I){const r=document.createElement("div");r.className="r";r.innerHTML="<span></span>";r.firstChild.textContent=x.n;for(const d of x.d?[0,1]:[0]){const b=document.createElement("button"),h=x.k+(d?"-demo":"");b.dataset.h=h;b.textContent=d?"Demo":"Slide";b.setAttribute("aria-label",x.n+(d?" demo":" slide"));b.onclick=()=>go(L.findIndex(y=>y.h===h),true);r.append(b)}menu.querySelector(".g").append(r)}
+go(Math.max(0,L.findIndex(x=>x.h===location.hash.slice(1))),true,false);const pop=()=>{const n=L.findIndex(x=>x.h===location.hash.slice(1));if(n>=0&&n!==c)go(n,n>c,false)};addEventListener("hashchange",pop);addEventListener("popstate",pop);
+</script></body></html>
